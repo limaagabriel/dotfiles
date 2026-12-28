@@ -1,5 +1,5 @@
-PERSONAL_SCRIPTS_HOME=$HOME/.local/share/personal-scripts
+SCRIPTS_HOME=$HOME/.local/share/personal-scripts/scripts
 
-source $PERSONAL_SCRIPTS_HOME/appearance.sh
-source $PERSONAL_SCRIPTS_HOME/workspaces.sh
-source $PERSONAL_SCRIPTS_HOME/keyboard.sh
+source $SCRIPTS_HOME/appearance.sh
+source $SCRIPTS_HOME/workspaces.sh
+source $SCRIPTS_HOME/keyboard.sh
