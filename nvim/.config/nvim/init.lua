@@ -385,7 +385,7 @@ do
   vim.pack.add { gh 'rose-pine/neovim' }
 
   -- Load the colorscheme here.
-  vim.cmd.colorscheme 'rose-pine'
+  vim.cmd.colorscheme 'rose-pine-moon'
 
   -- Highlight todo, notes, etc in comments
   vim.pack.add { gh 'folke/todo-comments.nvim' }
