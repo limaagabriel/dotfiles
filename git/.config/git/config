@@ -1,0 +1,69 @@
+[include]
+    path = ./themes/rose-pine.gitconfig
+
+[alias]
+	br = branch
+	ci = commit
+	co = checkout
+	cp = cherry-pick
+	dc = diff --cached
+	df = diff
+	pl = pull
+	rb = rebase
+	st = status
+[color]
+	ui = auto
+[core]
+	abbrev = 7
+	autocrlf = input
+	bare = false
+	editor = vi
+	hideDotFiles = dotGitOnly
+	filemode = true
+	logallrefupdates = true
+	repositoryformatversion = 0
+	hooksPath = /home/me/.config/git/hooks
+[credential]
+	helper = cache --timeout=86400
+[filter "lfs"]
+	clean = git-lfs clean %f
+	required = true
+	smudge = git-lfs smudge %f
+[gc]
+	auto = 0
+	autodetach = false
+[github]
+	#oauth-token = 123456789
+	user = brianchandotcom
+[git-pull-request]
+	close-default-comment = Merged. Thank you.
+	color-display-title-user = cyan
+	color-status = cyan
+	fetch-auto-update = true
+	update-method = rebase
+[merge]
+	renameLimit = 1000
+[pull]
+	rebase = true
+[push]
+	default = simple
+[user]
+	email = gabriel.lima@liferay.com
+	name = Gabriel Lima
+	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIZDqKVDbkEWgioENAtf7Gwe0/FD59EpqR3nb5og/But
+[init]
+	defaultBranch = main
+[gpg]
+	format = ssh
+[gpg "ssh"]
+	program = /opt/1Password/op-ssh-sign
+[commit]
+	gpgsign = true
+[delta]
+	navigate = true
+	light = false
+	line-numbers = true
+	side-by-side = false
+	features = rose-pine-moon
+	syntax-theme = rose-pine-moon
+	true-color = always

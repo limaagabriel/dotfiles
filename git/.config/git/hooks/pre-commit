@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Global pre-commit hook: scan staged changes for secrets via gitleaks.
+# Bypass (emergency only): git commit --no-verify
+
+set -e
+
+if ! command -v gitleaks >/dev/null 2>&1; then
+	echo "[pre-commit] gitleaks not installed — skipping secret scan" >&2
+	exit 0
+fi
+
+if ! gitleaks protect --staged --redact --verbose; then
+	echo >&2
+	echo "[pre-commit] gitleaks detected potential secret in staged changes." >&2
+	echo "[pre-commit] Review above. If false positive, add to .gitleaksignore or bypass with --no-verify." >&2
+	exit 1
+fi

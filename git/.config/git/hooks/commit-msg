@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Global commit-msg hook: strip Claude-Session trailers from the commit message.
+
+sed -i '' '/Claude-Session:/d' "$1" 2>/dev/null || sed -i '/Claude-Session:/d' "$1"
